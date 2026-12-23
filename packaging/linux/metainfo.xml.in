@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.outlinesplitter</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Outline Splitter</name>
+  <summary>Split PDFs by their outline (bookmarks)</summary>
+  <summary xml:lang="de">PDF nach Gliederung (Lesezeichen) aufteilen</summary>
+  <summary xml:lang="fr">Diviser des PDF selon leurs signets</summary>
+  <developer id="io.github.molni1993"><name>MolNi1993</name></developer>
+  <description>
+    <p>Outline Splitter cuts a PDF into several PDFs along its outline: one file per chapter, per section, or only for the entries you pick. Annotations, form fields, outline, links, attachments, layers, metadata and page numbers are kept. Links into another chapter point to the matching part file.</p>
+    <p>Everything happens on your own computer; the program does not need an internet connection.</p>
+  </description>
+  <launchable type="desktop-id">io.github.outlinesplitter.desktop</launchable>
+  <url type="homepage">https://github.com/MolNi1993/Simple-PDF-Outline-Splitter-Desktop</url>
+  <url type="bugtracker">https://github.com/MolNi1993/Simple-PDF-Outline-Splitter-Desktop/issues</url>
+  <screenshots>
+    <screenshot type="default"><image>https://raw.githubusercontent.com/MolNi1993/Simple-PDF-Outline-Splitter-Desktop/main/docs/images/en/3_whole.png</image></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="@VERSION@" date="@DATE@"/></releases>
+</component>

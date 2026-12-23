@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=Outline Splitter
+GenericName=PDF splitter
+GenericName[de]=PDF-Teiler
+GenericName[fr]=Diviseur de PDF
+Comment=Split PDFs by their outline (bookmarks)
+Comment[ar]=تقسيم ملفات PDF حسب الإشارات المرجعية
+Comment[bn]=বুকমার্ক অনুযায়ী PDF ভাগ করুন
+Comment[de]=PDF nach Gliederung (Lesezeichen) aufteilen
+Comment[es]=Divide PDF según sus marcadores
+Comment[fr]=Diviser des PDF selon leurs signets
+Comment[hi]=बुकमार्क के अनुसार PDF बाँटें
+Comment[pt]=Dividir PDFs pelos marcadores
+Comment[ru]=Разделение PDF по закладкам
+Comment[ur]=بک مارکس کے مطابق PDF تقسیم کریں
+Comment[zh_CN]=按书签拆分 PDF
+Exec=outline-splitter %F
+Icon=io.github.outlinesplitter
+Terminal=false
+Categories=Office;
+MimeType=application/pdf;
+Keywords=PDF;split;outline;bookmarks;chapters;
+StartupWMClass=io-github-outlinesplitter-MainKt
